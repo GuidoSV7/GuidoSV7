@@ -38,4 +38,5 @@ Top 8 de proyectos en NASA Space Apps Challenge 2024 y Diplomado en Arquitectura
 ## Contacto
 
 - LinkedIn: [linkedin.com/in/guidosalazar](https://www.linkedin.com/in/guidosalazar/)
+- Correo: [guidosalazardev@gmail.com](mailto:guidosalazardev@gmail.com)
 - Santa Cruz de la Sierra, Bolivia (UTC-4)
